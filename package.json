@@ -1,0 +1,12 @@
+{
+  "name": "premier-care-dashboard",
+  "private": true,
+  "workspaces": [
+    "doctor",
+    "care-coordinator",
+    "hos-admin",
+    "lab-technician",
+    "pharmacist",
+    "super-admin"
+  ]
+}
